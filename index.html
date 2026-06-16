@@ -19,12 +19,27 @@
       <a href="https://www.linkedin.com/in/ghanachari-sai-deepthi-3a1a44265" class="btn btn-outline" target="_blank">LinkedIn</a>
     </div>
     <div class="highlights">
-      <div><h3>6+ Months</h3><p>Industry Experience</p></div>
-      <div><h3>SAP BTP</h3><p>Certified Associate</p></div>
-      <div><h3>3+</h3><p>Technical Projects</p></div>
+      <div>
+        <h3>6+ Months</h3>
+        <p>Industry Experience</p>
     </div>
-  </div>
-</div>
+    <div>
+      <h3>SAP BASIS</h3>
+      <p>Consultant</p>
+    </div>
+
+    <div>
+      <h3>SAP BTP</h3>
+      <p>Certified Associate</p>
+    </div>
+    <div>
+      <h3>Web Developer</h3>
+    </div>
+    <div class="clickable"
+    onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+    <h3>3+</h3>
+    <p>Technical Projects</p>
+    </div>
 
 <section class="glass">
 <h2>About Me</h2>
@@ -55,22 +70,37 @@
 </div>
 </section>
 
-<section class="glass">
+<section class="glass" id="projects">
 <h2>Featured Projects</h2>
 
 <div class="project">
-<h3>🚆 Machine Vision for Railway Intrusion Detection</h3>
-<p>Developed a research-focused project on railway intrusion detection leveraging YOLO-based Computer Vision and Machine Learning techniques. Evaluated modern object detection approaches to enhance railway safety and reduce unauthorized track intrusions. Investigated emerging trends, challenges, and future directions in intelligent transportation systems.</p>
+<h3 onclick="toggleRailway()" class="clickable">
+🚆 Machine Vision for Railway Intrusion Detection
+</h3>
+
+<p id="railwayDesc" style="display:none;">
+Developed a research-focused project on railway intrusion detection leveraging YOLO-based Computer Vision and Machine Learning techniques. Evaluated modern object detection approaches to enhance railway safety and reduce unauthorized track intrusions. Investigated emerging trends, challenges, and future directions in intelligent transportation systems.
+</p>
 </div>
 
 <div class="project">
-<h3>🛡️ DDoS Attack Detection and Mitigation in SDN</h3>
-<p>Built a cybersecurity solution for identifying and mitigating DDoS attacks in Software Defined Networks. Applied machine learning techniques to analyze traffic behavior and improve attack detection efficiency.</p>
+<h3 onclick="toggleDDOS()" class="clickable">
+🛡️ DDoS Attack Detection and Mitigation in SDN
+</h3>
+
+<p id="ddosDesc" style="display:none;">
+Built a cybersecurity solution for identifying and mitigating DDoS attacks in Software Defined Networks. Applied machine learning techniques to analyze traffic behavior and improve attack detection efficiency.
+</p>
 </div>
 
 <div class="project">
-<h3>💻 Web Development Project</h3>
-<p>Created a dynamic Hackathon Web Portal to simplify event participation and information management. Implemented responsive design principles and interactive features to enhance accessibility and user engagement.</p>
+<h3 onclick="toggleWeb()" class="clickable">
+💻 Hackathon Web Portal
+</h3>
+
+<p id="webDesc" style="display:none;">
+Created a dynamic Hackathon Web Portal to simplify event participation and information management. Implemented responsive design principles and interactive features to enhance accessibility and user engagement.
+</p>
 </div>
 
 </section>
@@ -85,10 +115,24 @@
 <p>📧 ghanacharisaideepthi@gmail.com</p>
 <p>📍 Bengaluru, India</p>
 </section>
+<script>
+function toggleRailway() {
+    const desc = document.getElementById("railwayDesc");
+    desc.style.display =
+        desc.style.display === "none" ? "block" : "none";
+}
 
-<footer>
-Made with by Ghanachari Sai Deepthi
-</footer>
+function toggleDDOS() {
+    const desc = document.getElementById("ddosDesc");
+    desc.style.display =
+        desc.style.display === "none" ? "block" : "none";
+}
 
+function toggleWeb() {
+    const desc = document.getElementById("webDesc");
+    desc.style.display =
+        desc.style.display === "none" ? "block" : "none";
+}
+</script>
 </body>
 </html>
